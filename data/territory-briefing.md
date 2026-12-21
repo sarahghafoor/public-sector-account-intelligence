@@ -1,16 +1,10 @@
-# Territory briefing · 2026-12-14
+# Territory briefing · 2026-12-21
 
 Research priorities, not deal forecasts.
 
 ## New strategic signals
 
-- [Financial-system modernization and financial sustainability](https://www.gov.nl.ca/budget/2026/what-you-need-to-know/health-care/)
-- [Workforce planning and reducing agency-nurse reliance](https://nlhealthservices.ca/wp-content/uploads/2026/08/NLHealthServicesStrategicPlan2026-29.pdf#page=28)
-- [Budget-variance reporting and training for budget holders](https://nlhealthservices.ca/wp-content/uploads/2026/08/NLHealthServicesStrategicPlan2026-29.pdf#page=22)
-- [Unified employer and shared human-resources processes](https://sante.quebec/a-propos/notre-role/)
-- [Government-wide digital transformation and durable technology infrastructure](https://www.quebec.ca/gouvernement/ministeres-organismes/cybersecurite-numerique/publications/strategie-gouvernementale-cybersecurite-numerique-2024-2028)
-- [Expanded online services and administrative simplification](https://www.gov.nl.ca/budget/2026/what-you-need-to-know/a-plan-for-our-future/)
-- [Independent assessment of SAP ERP transformation](https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=a8a7017a-816f-431a-b493-87b77fda370d)
+No newly verified signals in the last seven days.
 
 ## Open RFx matches
 
