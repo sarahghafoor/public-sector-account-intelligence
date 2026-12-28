@@ -1,4 +1,4 @@
-# Territory briefing · 2026-12-21
+# Territory briefing · 2026-12-28
 
 Research priorities, not deal forecasts.
 
